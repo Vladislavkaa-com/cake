@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cake house</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="shortcut icon" href="main/favicon.jpg" type="image/x-icon" />
+    <link rel="shortcut icon" href="img/main/favicon.jpg" type="image/x-icon" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -14,71 +14,61 @@
     />
   </head>
   <body>
-    <header class="header">
-      <div class="header__container">
-        <img src="img/main/favicon.jpg" alt="логотип" class="header__img" />
-        <nav class="container__nav">
-          <div class="header__text">
-            <div class="header__list-one">Home</div>
-            <div class="header__list-link">Menu</div>
-            <div class="header__list-link">Buy</div>
-          </div>
-        </nav>
+    <nav>
+      <img src="img/main/favicon.jpg" alt="логотип" />
+      <section id="head">
+        <p><a href="#main">Home</a></p>
+        <p><a href="#cake">Menu</a></p>
+        <p><a href="/">Buy</a></p>
+      </section>
+    </nav>
+    <section id="main">
+      <div class="main__text">
+        <h1>CAKE HOUSE</h1>
+        <h3>
+           Chocolate ganache, raspberry mousse, pistachio cream with nut pieces.
+          Whipped cream and cream cheese frosting, lemon curd, hand-crafted
+          salted caramel. Crispy layers of waffles, praline, and caramelized
+          nuts. Each cake is a blend of 2-3 textures that create a perfect
+          symphony of flavor.
+        </h3>
+        <button><a>BUY</a></button>
       </div>
-    </header>
-    <main class="main">
-      <nav class="main__container">
-        <img src="img/main/торт.jpg" alt="торт" class="main__img" />
-        <div class="main__text">
-          <div class="main__title">CAKE HOUSE</div>
-          <div class="main__desc">
-             Chocolate ganache, raspberry mousse, pistachio cream with nut
-            pieces. Whipped cream and cream cheese frosting, lemon curd,
-            hand-crafted salted caramel. Crispy layers of waffles, praline, and
-            caramelized nuts. Each cake is a blend of 2-3 textures that create a
-            perfect symphony of flavor.
-          </div>
-          <button class="main__button">BUY</button>
-        </div>
-      </nav>
-      <selection class="path__container">
-        <nav class="path__nav">
-          <img class="path__img-two" src="img/main/двойной шоколад.jpg" />
-          <img class="path__img-one" src="img/main/ферреро.jpg" />
-          <img class="path__img-three" src="img/main/вишня шоколад.jpg" />
-          <div class="button__style">
-            <button class="path__button">
-              <a class="path__active" href="double chocolate.html">
-                DOUBLE CHOCOLATE
-              </a>
-            </button>
-            <button class="path__button">
-              <a class="path__active" href="ferrero.html"> FERRERO </a>
-            </button>
-            <button class="path__button">
-              <a class="path__active" href="cherry.html"> CHERRY CHOCOLATE </a>
-            </button>
-          </div>
-        </nav>
-      </selection>
-      <selection class="path__container">
-        <nav class="path__nav">
-          <img class="path__img-two" src="img/main/сникерс.jpg" />
-          <img class="path__img-one" src="img/main/орео.jpg" />
-          <img class="path__img-three" src="img/main/молочный ломтик.jpg" />
-          <div class="button__style">
-            <button class="path__button">
-              <a class="path__active" href="snickers.html"> SNICKERS </a>
-            </button>
-            <button class="path__button">
-              <a class="path__active" href="oreo.html"> OREO </a>
-            </button>
-            <button class="path__button">
-              <a class="path__active" href="milk.html"> MILK SLICE </a>
-            </button>
-          </div>
-        </nav>
-      </selection>
-    </main>
+      <img src="img/main/торт.jpg" alt="торт" />
+    </section>
+    <section id="cake">
+      <div class="photo__cake">
+        <img src="img/main/двойной шоколад.jpg" />
+        <img src="img/main/ферреро.jpg" />
+        <img src="img/main/вишня шоколад.jpg" />
+      </div>
+      <div class="name__cake-one">
+        <button>
+          <a href="double chocolate.html"> DOUBLE CHOCOLATE </a>
+        </button>
+        <button>
+          <a href="ferrero.html"> FERRERO </a>
+        </button>
+        <button>
+          <a href="cherry.html"> CHERRY CHOCOLATE </a>
+        </button>
+      </div>
+      <div class="photo__cake">
+        <img src="img/main/сникерс.jpg" />
+        <img src="img/main/орео.jpg" />
+        <img src="img/main/молочный ломтик.jpg" />
+      </div>
+      <div class="name__cake-two">
+        <button>
+          <a href="snickers.html"> SNICKERS </a>
+        </button>
+        <button>
+          <a href="oreo.html"> OREO </a>
+        </button>
+        <button>
+          <a href="milk.html"> MILK SLICE </a>
+        </button>
+      </div>
+    </section>
   </body>
 </html>
